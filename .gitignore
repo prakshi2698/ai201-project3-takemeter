@@ -1,0 +1,15 @@
+# secrets — NEVER commit your Groq key
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# raw scrape (keep the final labeled CSV, not the dumps)
+raw_comments_*.csv
+
+# OS
+.DS_Store

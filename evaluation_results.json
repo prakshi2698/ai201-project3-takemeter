@@ -1,0 +1,76 @@
+{
+  "test_set_size": 49,
+  "label_distribution_test": {
+    "hot_take": 30,
+    "analysis": 14,
+    "reaction": 5
+  },
+  "baseline_zeroshot": {
+    "model": "facebook/bart-large-mnli (zero-shot, no fine-tuning)",
+    "accuracy": 0.5102,
+    "macro_f1": 0.3333,
+    "per_class": {
+      "analysis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "hot_take": {
+        "precision": 0.611,
+        "recall": 0.733,
+        "f1": 0.667
+      },
+      "reaction": {
+        "precision": 0.231,
+        "recall": 0.6,
+        "f1": 0.333
+      }
+    }
+  },
+  "finetuned_distilbert": {
+    "model": "distilbert-base-uncased",
+    "accuracy": 0.6939,
+    "macro_f1": 0.4315,
+    "per_class": {
+      "analysis": {
+        "precision": 0.833,
+        "recall": 0.357,
+        "f1": 0.5
+      },
+      "hot_take": {
+        "precision": 0.674,
+        "recall": 0.967,
+        "f1": 0.795
+      },
+      "reaction": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "confusion_matrix_finetuned": {
+    "labels": [
+      "analysis",
+      "hot_take",
+      "reaction"
+    ],
+    "matrix": [
+      [
+        5,
+        9,
+        0
+      ],
+      [
+        1,
+        29,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ]
+    ]
+  }
+}
